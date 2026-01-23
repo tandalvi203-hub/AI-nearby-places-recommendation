@@ -2,14 +2,14 @@
 
 An AI-driven, location-based web application that recommends nearby cafes, hospitals, and restaurants based on user proximity, ratings, and distance.
 This project is developed as a demo system for Mumbai city using a fixed user location (Mumbai center) and deployed using Streamlit Cloud.
-
-
+<br><br>
+<br>
 
 📌 Project Overview
 
 Finding the most suitable nearby places can be challenging due to the availability of multiple options with varying distances and ratings. This project addresses the problem by providing top-5 nearby recommendations using location data, user ratings, and distance calculations, presented through an interactive web interface and map visualization.
-
-
+<br><br>
+<br>
 
 🎯 Objectives
 
@@ -22,8 +22,8 @@ Display results in both tabular and map view
 Provide an intuitive and interactive user interface
 
 Deploy the application for real-time access
-
-
+<br><br>
+<br>
 
 🧩 Features
 
@@ -42,8 +42,8 @@ Always-visible place names
 Hover tooltips showing rating and distance
 
 🌐 Live deployed web application
-
-
+<br><br>
+<br>
 
 🏗️ System Development Approach
 
@@ -78,8 +78,8 @@ Deployment
 Version control using GitHub
 
 Deployed using Streamlit Cloud
-
-
+<br><br>
+<br>
 
 🧠 Algorithm Used
 
@@ -92,8 +92,8 @@ Sorting Algorithm
 Primary key: Rating (descending)
 
 Secondary key: Distance (ascending)
-
-
+<br><br>
+<br>
 
 🛠️ Technologies Used
 Technology	Purpose
@@ -104,8 +104,8 @@ Streamlit	Interactive web application
 PyDeck	Map visualization with labels and hover details
 GitHub	Version control and project hosting
 Streamlit Cloud	Application deployment
-
-
+<br><br>
+<br>
 
 📍 User Location Assumption
 
@@ -115,15 +115,15 @@ This assumption is used only for demo and academic purposes
 
 Latitude: 19.0760  
 Longitude: 72.8777
-
-
+<br><br>
+<br>
 
 🚀 Live Deployment
 
 🔗 Live Application:
 https://ai-nearby-places-recommendation-mgo5ebgbbansfv83pn6sbx.streamlit.app/
-
-
+<br><br>
+<br>
 
 📂 Project Structure
 AI-nearby-places-recommendation/
@@ -134,9 +134,8 @@ AI-nearby-places-recommendation/
 ├── README.md    
 ├── AI_Smart_Nearby_Places_Recommende.ipynb
 ├── AI_Project_Internship_EdunetFoundation.pptx
-
-
-
+<br><br>
+<br>
 
 📊 Results
 
@@ -147,8 +146,8 @@ Accurate distance calculation from user location
 Clean and interactive UI
 
 Map visualization enhances user understanding
-
-
+<br><br>
+<br>
 
 🔮 Future Scope
 
@@ -161,8 +160,8 @@ Integrate Google Maps API for navigation
 Include user login and preference learning
 
 Add review sentiment analysis
-
-
+<br><br>
+<br>
 
 📚 References
 
@@ -175,7 +174,8 @@ Geopy Documentation – https://geopy.readthedocs.io
 PyDeck Documentation – https://deckgl.readthedocs.io
 
 GitHub – https://github.com
-
+<br><br>
+<br>
 
 👩‍💻 Author
 
