@@ -11,7 +11,7 @@ st.set_page_config(
 # Load data
 @st.cache_data
 def load_data():
-    return pd.read_csv("mumbai_places_data.csv")
+    return pd.read_csv("Dataset_Mumbai.csv")
 
 df = load_data()
 
