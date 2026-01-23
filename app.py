@@ -2,44 +2,41 @@ import streamlit as st
 import pandas as pd
 from geopy.distance import geodesic
 
-# Page config
+# -------------------------------
+# Page Configuration
+# -------------------------------
 st.set_page_config(
-    page_title="AI Nearby Places Recommendation",
+    page_title="AI-Smart Nearby Places Recommendation System",
     layout="wide"
 )
 
-# Load data
+# -------------------------------
+# Load Data
+# -------------------------------
 @st.cache_data
 def load_data():
     return pd.read_csv("Dataset_Mumbai.csv")
 
 df = load_data()
 
-# Header
-st.title("🧠 AI-Smart Nearby Places Recommendation System")
-st.subheader("Mumbai City")
-st.write("Select a category to get Top-5 nearby recommendations")
+# -------------------------------
+# User Location (Fixed for Mumbai demo)
+# -------------------------------
+USER_LOCATION = (19.0760, 72.8777)  # Mumbai center
 
-# User location (fixed for demo – Mumbai)
-USER_LOCATION = (19.0760, 72.8777)
-
-# Category selection
-category = st.radio(
-    "Select Category",
-    ["cafe", "hospital", "restaurant"],
-    horizontal=True
-)
-
-# Recommendation logic
+# -------------------------------
+# Recommendation Logic
+# -------------------------------
 def recommend_places(category):
     data = df[df["category"] == category].copy()
 
     if data.empty:
-        return pd.DataFrame({"Message": ["No data available for this category"]})
+        return None
 
     data["distance_km"] = data.apply(
         lambda row: geodesic(
-            USER_LOCATION, (row["latitude"], row["longitude"])
+            USER_LOCATION,
+            (row["latitude"], row["longitude"])
         ).km,
         axis=1
     )
@@ -49,9 +46,57 @@ def recommend_places(category):
         ascending=[False, True]
     ).head(5)
 
-    return top5[["name", "rating", "distance_km"]]
+    return top5
 
-# Button
-if st.button(f"Get {category.capitalize()} Recommendations"):
+# -------------------------------
+# UI Header
+# -------------------------------
+st.title("🧠 AI-Smart Nearby Places Recommendation System")
+st.subheader("Mumbai City")
+st.write("Select a category to get Top-5 nearby recommendations")
+
+# -------------------------------
+# Category Selection
+# -------------------------------
+category = st.radio(
+    "Select Category",
+    ["cafe", "hospital", "restaurant"],
+    horizontal=True
+)
+
+button_label = f"Get {category.capitalize()} Recommendations"
+
+# -------------------------------
+# Action Button
+# -------------------------------
+if st.button(button_label):
+
     result = recommend_places(category)
-    st.dataframe(result, use_container_width=True)
+
+    if result is None:
+        st.error("No data available for this category")
+    else:
+        # -------------------------------
+        # Display Table
+        # -------------------------------
+        st.subheader("📊 Top-5 Recommended Places")
+
+        display_df = result[["name", "rating", "distance_km"]]
+        st.dataframe(display_df, use_container_width=True)
+
+        # -------------------------------
+        # Map View
+        # -------------------------------
+        st.subheader("📍 Location View")
+
+        map_df = result[["latitude", "longitude"]].rename(
+            columns={"latitude": "lat", "longitude": "lon"}
+        )
+
+        st.map(map_df)
+
+# -------------------------------
+# Footer
+# -------------------------------
+st.markdown("---")
+st.caption("Built with Streamlit • AI-based location recommendation system")
