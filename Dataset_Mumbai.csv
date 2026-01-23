@@ -1,0 +1,161 @@
+name,latitude,longitude,rating,reviews,category,city
+Street Foods by Punjab Grill,19.0962776,72.874303,3.502920768,217,cafe,Mumbai
+Burger King,19.0961519,72.8749394,3.733282951,192,cafe,Mumbai
+asia seven,19.0962077,72.8742368,4.777034497,196,cafe,Mumbai
+KFC,19.0961507,72.8741614,3.782200803,139,cafe,Mumbai
+Wok Express,19.0652996,72.8615569,3.638302384,345,cafe,Mumbai
+Domino's,19.064626,72.8607826,4.975777908,283,cafe,Mumbai
+McDonald's,19.0653617,72.8616414,4.336218512,352,cafe,Mumbai
+Jugnu Soda Pub,19.0755305,72.9053566,4.803583738,228,cafe,Mumbai
+What The Fries,19.0801278,72.8537671,4.553919521,235,cafe,Mumbai
+Chitale Bandhu,19.0921641,72.8572109,3.740131309,328,cafe,Mumbai
+Haldiram's,19.091692,72.8568596,4.25620321,178,cafe,Mumbai
+Tiffins,19.0804748,72.8894691,4.537661319,274,cafe,Mumbai
+Divesh Vada Pav Center,19.0845689,72.8902802,4.064542931,245,cafe,Mumbai
+Domino's,19.0752931,72.8767607,4.584660754,184,cafe,Mumbai
+KFC,19.0953348,72.8763247,4.293244915,203,cafe,Mumbai
+Jimmy Boy Canteen,19.0734163,72.8977693,4.521274636,366,cafe,Mumbai
+Engineering School Canteen,19.0732124,72.9001911,3.803804981,453,cafe,Mumbai
+Sadakchaap,19.0576139,72.8984145,4.038209916,139,cafe,Mumbai
+Dominos,19.0543136,72.8932744,4.999227765,81,cafe,Mumbai
+Ameeta patil  Nursing Home,19.0622247,72.8997288,4.398292905,484,hospital,Mumbai
+Mata Ramabai B Ambedkar Hospital,19.0557141,72.8946408,4.423390737,131,hospital,Mumbai
+maa hospital,19.0585059,72.8904048,3.835076545,175,hospital,Mumbai
+Kurla Nursing Room,19.0708167,72.8806792,4.396439211,136,hospital,Mumbai
+v care hospital intensive& unit care,19.0634778,72.8817876,4.335847018,161,hospital,Mumbai
+arpan nursing home,19.0693933,72.8781202,4.391187112,475,hospital,Mumbai
+fauziya hospital,19.0627584,72.8731765,4.939556608,451,hospital,Mumbai
+arayan hospital,19.0636096,72.8819271,4.251875146,162,hospital,Mumbai
+Tiwari Hospital,19.09722,72.888041,4.975418614,187,hospital,Mumbai
+Kurla Municipal Hospital,19.0815079,72.8831157,3.619174043,351,hospital,Mumbai
+Unknown,19.0938333,72.898646,3.882491052,444,hospital,Mumbai
+Ashirvaad Heart Hospital,19.0763785,72.9054696,4.560098007,407,hospital,Mumbai
+Dr.Sanjay Sonar Laparoscopy and Scopy Center,19.059025,72.8973126,4.98746487,357,hospital,Mumbai
+Shree Chembur Jain Medical Relief Centre,19.0563744,72.8957395,4.3937988,450,hospital,Mumbai
+Yash Eye Care and Polyclinic,19.0608303,72.8985729,4.945573176,154,hospital,Mumbai
+Dr. Das Hospital - Chembur (Mumbai),19.0596994,72.8997535,4.572356474,364,hospital,Mumbai
+Hegde Hospital,19.0606625,72.8997141,4.267651446,285,hospital,Mumbai
+Dr Nandita Rane's Eye Clinic,19.0694366,72.9038545,3.675884051,276,hospital,Mumbai
+Patankar's Hand and Limb Reconstruction Clinic,19.0610033,72.8985974,3.685768031,487,hospital,Mumbai
+Icon Hospital and Research Centre,19.0618187,72.8980838,4.577384476,81,hospital,Mumbai
+"Swastik Hospital and Research Centre, Mumbai",19.0552184,72.8898903,4.39805299,186,hospital,Mumbai
+Sitla Hospital,19.0526628,72.8911664,4.364624436,132,hospital,Mumbai
+Tara Neo Surg Hospital,19.0757589,72.9030552,3.695810639,230,hospital,Mumbai
+The Eye Super Specialities,19.0793026,72.902154,4.204723923,498,hospital,Mumbai
+Advanced Orthopaedic and Super Speciality Center,19.0791531,72.9039431,3.58281149,312,hospital,Mumbai
+Sushila Hospital-Icu and Maternity,19.0829325,72.8819436,3.633449151,369,hospital,Mumbai
+V Care Hospital and Icu,19.062706,72.8815868,3.98158511,462,hospital,Mumbai
+Aryan Hospital and Iccu - Kurla-Mumbai,19.0630077,72.8823915,3.867391062,457,hospital,Mumbai
+Surana Sethia Hospital And Research Centre,19.0535553,72.8870063,4.58345306,145,hospital,Mumbai
+Durga Maternity and Surgical Nursing Home,19.0758488,72.8608239,4.174129274,289,hospital,Mumbai
+"Shreeji Hospital, Ghatkopar",19.0844927,72.9048134,4.548822007,189,hospital,Mumbai
+Varsha Parekh Maternity and Surgical Hospital,19.0610324,72.8985131,3.520652691,202,hospital,Mumbai
+Shree Sukh Shanti Hospital,19.0878791,72.9023337,4.273761061,432,hospital,Mumbai
+"Saraswati Eye Hospital, Mumbai",19.0799959,72.9043213,4.103371098,124,hospital,Mumbai
+Ashirwad Heart Hospital,19.076179,72.9056409,3.785397387,373,hospital,Mumbai
+Hiren Mehta Eye Care Centre,19.0798083,72.9058863,4.826508409,272,hospital,Mumbai
+Mangal Anand Hospital,19.0565988,72.8905401,4.279142048,137,hospital,Mumbai
+Aseem Orthopaedic Hospital,19.0799452,72.8545234,4.802338331,454,hospital,Mumbai
+"J.P Hospital, Mumbai",19.1012531,72.8853004,3.879683271,282,hospital,Mumbai
+Dr. Raut's Maternity and Surgical Nursing Home,19.0804497,72.8562031,4.298223828,286,hospital,Mumbai
+Rushabh Eye Hospital and Laser Centre,19.0594446,72.9000807,3.640104063,490,hospital,Mumbai
+"Ashwini Maternity and Surgical Hospital,Ghatkopar(E)",19.0800884,72.9043441,4.458245315,240,hospital,Mumbai
+Jain Eye Clinic,19.0796436,72.9043186,4.510101353,222,hospital,Mumbai
+Mandakini Nuclear Imaging Centre,19.0741124,72.90572,3.807517034,219,hospital,Mumbai
+Doshi Nursing Home,19.0831721,72.9047189,4.791109694,202,hospital,Mumbai
+Dr Chauhans Sanjeevani Hospital,19.0699633,72.9047685,4.630129546,241,hospital,Mumbai
+Ami Drashti Eye Care Centre,19.0806727,72.9039069,3.532077472,406,hospital,Mumbai
+Dr. Trivedi's Maternity Nursing Home & Aakar IVF Test Tube Baby Centre,19.0782709,72.9058555,3.980038329,346,hospital,Mumbai
+Despande Nursing Home,19.0704407,72.8751061,4.283955189,278,hospital,Mumbai
+Sai Kripa Childrens Hospital,19.0606684,72.8996381,4.846740392,319,hospital,Mumbai
+Bakul Parekh Children Hospital,19.0791429,72.9038519,3.58037708,215,hospital,Mumbai
+Daycare Angels,19.0565342,72.8895275,4.805306362,131,hospital,Mumbai
+Tandon Hospital,19.0597001,72.8996768,4.688553158,129,hospital,Mumbai
+Apex Kidney Care Pvt. Ltd.,19.0611444,72.8948718,4.901752976,226,hospital,Mumbai
+Dr. Dipak Desai's Ear Nose and Throat Hospital,19.0824839,72.9049838,4.448819684,486,hospital,Mumbai
+Prarushi Healthcare Pvt Ltd / Kusumesh Chandra Maternity Hospital,19.0626503,72.881615,4.648244748,173,hospital,Mumbai
+Kalina Hospital,19.078004,72.86302,3.668454608,178,hospital,Mumbai
+Unknown,19.0786832,72.9013145,4.702940987,434,hospital,Mumbai
+Matoshri Ramabai Ambedkar Maternity Hospital,19.056203,72.894763,4.641494391,280,hospital,Mumbai
+Subhash Hospital,19.0826988,72.8816976,3.98599391,276,hospital,Mumbai
+Lions Club Medical Centre General Hospital,19.0615419,72.8725536,3.723313414,208,hospital,Mumbai
+Buddh Colony BMC Hospital,19.0797861,72.8827185,4.970887982,114,hospital,Mumbai
+Kankal Hospital Child Specialist,19.068348,72.901948,4.398750409,456,hospital,Mumbai
+Sai Hospital,19.054452,72.891364,4.734950265,308,hospital,Mumbai
+Muskaan Hospital,19.078367,72.880408,3.805429294,128,hospital,Mumbai
+Habib Hospital,19.078247,72.880101,3.840531347,298,hospital,Mumbai
+Uma Hospital,19.094566,72.8870507,4.209443392,452,hospital,Mumbai
+Alphine Life Solutions General Hospital,19.072612,72.871065,4.989665508,461,hospital,Mumbai
+Santrupti Hospital,19.053227,72.876813,3.599722268,491,hospital,Mumbai
+Masoom Child Hospital,19.0818439,72.8821058,4.337944767,307,hospital,Mumbai
+Shrimati Diwaliben Mohanlal Mehta Maa Sarvasadharan Rugnalay Hospital,19.0619918,72.8967193,4.53746175,299,hospital,Mumbai
+Shree Hospital,19.0605329,72.9000956,3.815022621,459,hospital,Mumbai
+Prathamesh Hospital,19.052772,72.87496,4.708973521,369,hospital,Mumbai
+Central Hospital & Child Care Centre,19.1002971,72.8829976,3.734925761,379,hospital,Mumbai
+Apex Multi Speciality Hospital,19.0994867,72.8916481,4.777384675,353,hospital,Mumbai
+Mohili Village Municipal Hospital,19.097922,72.892138,4.420470997,418,hospital,Mumbai
+Shashikant Hospital,19.061966,72.901475,4.115902079,242,hospital,Mumbai
+Sapna Health Care Centre Pvt Ltd,19.0846423,72.8836535,4.875253876,302,hospital,Mumbai
+Dalvi Nursing Home,19.0526857,72.8732117,4.266154989,96,hospital,Mumbai
+Bhabha Hospital,19.0708455,72.878112,4.206843268,129,hospital,Mumbai
+Fauziya hospital,19.0627787,72.8731767,3.865667622,264,hospital,Mumbai
+bhabha hospital,19.0708724,72.8781127,3.964661078,99,hospital,Mumbai
+Alphine life solutions general hospital,19.072649,72.8710522,4.664634012,408,hospital,Mumbai
+Dalvi nursing home,19.0527267,72.8732182,4.795100574,295,hospital,Mumbai
+Prathamesh hospital,19.0528,72.8749595,4.970011015,177,hospital,Mumbai
+Brihanmumbai mucipality Hospital,19.0532885,72.8751862,4.64115045,265,hospital,Mumbai
+Santrupti hospital,19.0532245,72.876812,4.132426958,54,hospital,Mumbai
+Dr.Sanjay sonar laparoscopy and scopy centre,19.0590301,72.8973108,4.629297453,210,hospital,Mumbai
+Amita Patil Nursing Home,19.0622534,72.8997239,3.821105736,442,hospital,Mumbai
+Unknown,19.0814514,72.8569934,4.994644339,449,hospital,Mumbai
+Noble chemist,19.0771201,72.9022577,4.787874363,226,hospital,Mumbai
+SADGURU RESTAURANT,19.0622302,72.9007583,4.333727689,173,restaurant,Mumbai
+Domino's,19.0542862,72.8932735,4.700630566,419,restaurant,Mumbai
+Shiv Sagar,19.0993472,72.8737316,4.334474482,417,restaurant,Mumbai
+Sahara,19.0796355,72.8799871,4.523092464,193,restaurant,Mumbai
+Skyway,19.0805957,72.8812014,4.111474656,288,restaurant,Mumbai
+Hotel Ravi Pure Veg,19.0747496,72.8709793,4.346601311,324,restaurant,Mumbai
+GULAM MOHHAMED SHUBRATI BUILDING;suleman usman mithiwala,19.0621078,72.8769645,4.273993469,86,restaurant,Mumbai
+Sheetal Restaurant,19.0647322,72.8823854,4.424872731,323,restaurant,Mumbai
+cafe nar restarunt,19.064423,72.8818866,3.917259509,279,restaurant,Mumbai
+sawali hotel,19.0630215,72.8828264,3.793071213,342,restaurant,Mumbai
+Metro,19.0604661,72.8727812,4.743112821,384,restaurant,Mumbai
+Soda Bottle Opener Wala,19.063466,72.862225,4.808481716,224,restaurant,Mumbai
+Cafe Dilshad,19.0992907,72.8878533,3.522434516,376,restaurant,Mumbai
+Pizza Hut,19.0960851,72.8741102,3.65535808,302,restaurant,Mumbai
+Rajwada Thal™,19.0655213,72.8616144,3.751781456,245,restaurant,Mumbai
+Kailash Sarovar,19.0654768,72.8616466,4.862056708,442,restaurant,Mumbai
+Unknown,19.0614924,72.8997348,3.616850173,436,restaurant,Mumbai
+Geeta Bhawan,19.0607375,72.9003482,4.690854235,75,restaurant,Mumbai
+Jai Bhavani Restaurant,19.0945851,72.8981416,4.091092161,496,restaurant,Mumbai
+Burn Bar and Kitchen,19.0722688,72.8703023,3.888993668,280,restaurant,Mumbai
+Shawarma's & More,19.0770035,72.8659697,3.888453934,436,restaurant,Mumbai
+Achija Restaurant,19.0801689,72.9054558,4.631737775,459,restaurant,Mumbai
+Unknown,19.0822752,72.8953991,4.840876741,474,restaurant,Mumbai
+Vaishali Family Restaurant & Bar,19.0971989,72.8833512,4.454808755,310,restaurant,Mumbai
+Indian Accent,19.0643615,72.8662339,4.790930483,184,restaurant,Mumbai
+CinCin,19.0608947,72.863034,3.572306119,291,restaurant,Mumbai
+Yauatcha,19.0609644,72.8628825,4.218485314,118,restaurant,Mumbai
+Nara Thai,19.0609555,72.8627457,4.156830533,406,restaurant,Mumbai
+Hitchki,19.0695355,72.869828,4.609842136,124,restaurant,Mumbai
+Kyma,19.0603737,72.8653675,3.615122645,259,restaurant,Mumbai
+Sequel,19.0603661,72.8651664,3.607528782,228,restaurant,Mumbai
+Amazonia,19.0593672,72.8650108,4.993362738,60,restaurant,Mumbai
+Butterfly High,19.0592821,72.8650856,3.832506957,261,restaurant,Mumbai
+O Pedro,19.059327,72.8650376,4.208547961,448,restaurant,Mumbai
+Origami Japanese & Korean Restaurant,19.0611165,72.868149,3.74498985,320,restaurant,Mumbai
+Shivsagar,19.1000164,72.8739181,4.845704094,159,restaurant,Mumbai
+Nityanand Family Restaurant,19.0805224,72.8897014,3.689336926,469,restaurant,Mumbai
+Al-baik.com,19.0922998,72.8827211,3.900692641,384,restaurant,Mumbai
+Hotel Sitaram,19.0831187,72.8851007,4.250444312,289,restaurant,Mumbai
+Istanbul Darbar,19.0790685,72.8799913,4.362692456,76,restaurant,Mumbai
+PizzaExpress,19.0692375,72.8694557,4.538523113,267,restaurant,Mumbai
+SHAHI Dessert and Fast Food Juice,19.0824643,72.8822461,4.922773209,446,restaurant,Mumbai
+Karizma Dhaba,19.0770406,72.8780007,4.938272881,208,restaurant,Mumbai
+Sunlight Restaurant,19.0816717,72.8817638,3.983488711,233,restaurant,Mumbai
+Hanuman Hotel,19.0807466,72.8961211,4.054185292,283,restaurant,Mumbai
+Lark pure Veg Restaurant,19.0799492,72.8956772,3.83380243,152,restaurant,Mumbai
+Hrezzo Restaurant,19.0821531,72.8953863,4.869004061,140,restaurant,Mumbai
+The Cram Bar,19.0955218,72.8761889,4.107854155,478,restaurant,Mumbai
+Mani's,19.061043,72.8985203,3.848143537,346,restaurant,Mumbai
+blossom,19.0753432,72.9052278,3.646156131,132,restaurant,Mumbai
