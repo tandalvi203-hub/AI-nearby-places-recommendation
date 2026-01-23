@@ -87,13 +87,49 @@ if st.button(button_label):
         # -------------------------------
         # Map View
         # -------------------------------
-        st.subheader("📍 Location View")
+        import pydeck as pdk
 
-        map_df = result[["latitude", "longitude"]].rename(
-            columns={"latitude": "lat", "longitude": "lon"}
-        )
+st.subheader("📍 Location View (Hover to see details)")
 
-        st.map(map_df)
+map_df = result.copy()
+map_df["lat"] = map_df["latitude"]
+map_df["lon"] = map_df["longitude"]
+
+layer = pdk.Layer(
+    "ScatterplotLayer",
+    data=map_df,
+    get_position="[lon, lat]",
+    get_radius=120,
+    get_fill_color=[255, 99, 71],  # tomato red
+    pickable=True
+)
+
+view_state = pdk.ViewState(
+    latitude=map_df["lat"].mean(),
+    longitude=map_df["lon"].mean(),
+    zoom=12
+)
+
+tooltip = {
+    "html": """
+    <b>{name}</b><br/>
+    ⭐ Rating: {rating}<br/>
+    📏 Distance: {distance_km} km
+    """,
+    "style": {
+        "backgroundColor": "white",
+        "color": "black"
+    }
+}
+
+st.pydeck_chart(
+    pdk.Deck(
+        layers=[layer],
+        initial_view_state=view_state,
+        tooltip=tooltip
+    )
+)
+
 
 # -------------------------------
 # Footer
