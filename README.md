@@ -4,9 +4,11 @@ An AI-driven, location-based web application that recommends nearby cafes, hospi
 This project is developed as a demo system for Mumbai city using a fixed user location (Mumbai center) and deployed using Streamlit Cloud.
 
 
+
 📌 Project Overview
 
 Finding the most suitable nearby places can be challenging due to the availability of multiple options with varying distances and ratings. This project addresses the problem by providing top-5 nearby recommendations using location data, user ratings, and distance calculations, presented through an interactive web interface and map visualization.
+
 
 
 🎯 Objectives
@@ -20,6 +22,7 @@ Display results in both tabular and map view
 Provide an intuitive and interactive user interface
 
 Deploy the application for real-time access
+
 
 
 🧩 Features
@@ -39,6 +42,7 @@ Always-visible place names
 Hover tooltips showing rating and distance
 
 🌐 Live deployed web application
+
 
 
 🏗️ System Development Approach
@@ -76,6 +80,7 @@ Version control using GitHub
 Deployed using Streamlit Cloud
 
 
+
 🧠 Algorithm Used
 
 Geodesic Distance Calculation
@@ -89,6 +94,7 @@ Primary key: Rating (descending)
 Secondary key: Distance (ascending)
 
 
+
 🛠️ Technologies Used
 Technology	Purpose
 Python	Core programming language
@@ -98,6 +104,7 @@ Streamlit	Interactive web application
 PyDeck	Map visualization with labels and hover details
 GitHub	Version control and project hosting
 Streamlit Cloud	Application deployment
+
 
 
 📍 User Location Assumption
@@ -110,10 +117,12 @@ Latitude: 19.0760
 Longitude: 72.8777
 
 
+
 🚀 Live Deployment
 
 🔗 Live Application:
 https://ai-nearby-places-recommendation-mgo5ebgbbansfv83pn6sbx.streamlit.app/
+
 
 
 📂 Project Structure
@@ -127,9 +136,6 @@ AI-nearby-places-recommendation/
 ├── AI_Project_Internship_EdunetFoundation.pptx
 
 
-Run the application
-
-streamlit run app.py
 
 
 📊 Results
@@ -143,6 +149,7 @@ Clean and interactive UI
 Map visualization enhances user understanding
 
 
+
 🔮 Future Scope
 
 Use real-time GPS location instead of fixed location
@@ -154,6 +161,7 @@ Integrate Google Maps API for navigation
 Include user login and preference learning
 
 Add review sentiment analysis
+
 
 
 📚 References
