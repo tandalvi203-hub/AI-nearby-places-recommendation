@@ -1,17 +1,17 @@
-🧠 AI-Smart Nearby Places Recommendation System
+<h2>🧠 AI-Smart Nearby Places Recommendation System</h2>
 
 An AI-driven, location-based web application that recommends nearby cafes, hospitals, and restaurants based on user proximity, ratings, and distance.
 This project is developed as a demo system for Mumbai city using a fixed user location (Mumbai center) and deployed using Streamlit Cloud.
 <br><br>
 <br>
 
-📌 Project Overview
+<h2>📌 Project Overview</h2>h2>
 
 Finding the most suitable nearby places can be challenging due to the availability of multiple options with varying distances and ratings. This project addresses the problem by providing top-5 nearby recommendations using location data, user ratings, and distance calculations, presented through an interactive web interface and map visualization.
 <br><br>
 <br>
 
-🎯 Objectives
+<h2>🎯 Objectives</h2>h2>
 
 Recommend top-5 nearby places based on category selection
 
@@ -25,7 +25,7 @@ Deploy the application for real-time access
 <br><br>
 <br>
 
-🧩 Features
+<h2>🧩 Features</h2>
 
 📍 Location-based recommendations
 
@@ -45,69 +45,51 @@ Hover tooltips showing rating and distance
 <br><br>
 <br>
 
-🏗️ System Development Approach
+<h2>🏗️ System Development Approach</h2>
 
-Data Collection
+<h3>Data Collection:</h3> Pre-collected dataset containing place name, category, latitude, longitude, and ratings for Mumbai.
 
-Pre-collected dataset containing place name, category, latitude, longitude, and ratings for Mumbai.
+<h3>Data Processing:</h3> Filter places based on selected category. Compute distance from user location using geodesic formula
 
-Data Processing
-
-Filter places based on selected category
-
-Compute distance from user location using geodesic formula
-
-Recommendation Logic
-
+<h3>Recommendation Logic:</h3>
 Sort places by:
+  Higher rating (descending)
+  Shorter distance (ascending)
+  Select top-5 recommendations
 
-Higher rating (descending)
-
-Shorter distance (ascending)
-
-Select top-5 recommendations
-
-Visualization
-
-Display results in table format
-
+<h3>Visualization:</h3> Display results in table format
 Plot locations on an interactive map using PyDeck
 
-Deployment
-
-Version control using GitHub
-
+<h3>Deployment:</h3> Version control using GitHub
 Deployed using Streamlit Cloud
 <br><br>
 <br>
 
-🧠 Algorithm Used
+<h2>🧠 Algorithm Used</h2>
 
-Geodesic Distance Calculation
+<h3>Geodesic Distance Calculation:</h3> Calculates real-world distance between two geographic points (latitude & longitude)
 
-Calculates real-world distance between two geographic points (latitude & longitude)
+<h3>Sorting Algorithm</h3>
 
-Sorting Algorithm
+<h3>Primary key:</h3> Rating (descending)
 
-Primary key: Rating (descending)
-
-Secondary key: Distance (ascending)
+<h3>Secondary key:</h3> Distance (ascending)
 <br><br>
 <br>
 
-🛠️ Technologies Used
+<h2>🛠️ Technologies Used</h2>
 Technology	Purpose
-Python	Core programming language
-Pandas	Data manipulation and analysis
-Geopy	Distance calculation between coordinates
-Streamlit	Interactive web application
-PyDeck	Map visualization with labels and hover details
-GitHub	Version control and project hosting
-Streamlit Cloud	Application deployment
+Python:	Core programming language
+Pandas:	Data manipulation and analysis
+Geopy:	Distance calculation between coordinates
+Streamlit:	Interactive web application
+PyDeck:	Map visualization with labels and hover details
+GitHub:	Version control and project hosting
+Streamlit: Cloud	Application deployment
 <br><br>
 <br>
 
-📍 User Location Assumption
+<h2>📍 User Location Assumption</h2>
 
 User location is fixed at Mumbai city center
 
@@ -118,14 +100,14 @@ Longitude: 72.8777
 <br><br>
 <br>
 
-🚀 Live Deployment
+<h2>🚀 Live Deployment</h2>
 
 🔗 Live Application:
 https://ai-nearby-places-recommendation-mgo5ebgbbansfv83pn6sbx.streamlit.app/
 <br><br>
 <br>
 
-📂 Project Structure
+<h2>📂 Project Structure</h2>
 AI-nearby-places-recommendation/
 │
 ├── app.py                 # Main Streamlit application
@@ -137,7 +119,7 @@ AI-nearby-places-recommendation/
 <br><br>
 <br>
 
-📊 Results
+<h2>📊 Results</h2>
 
 Successfully recommends top-5 nearby places
 
@@ -149,7 +131,7 @@ Map visualization enhances user understanding
 <br><br>
 <br>
 
-🔮 Future Scope
+<h2>🔮 Future Scope</h2>
 
 Use real-time GPS location instead of fixed location
 
@@ -163,7 +145,7 @@ Add review sentiment analysis
 <br><br>
 <br>
 
-📚 References
+<h2>📚 References</h2>
 
 Streamlit Documentation – https://docs.streamlit.io
 
@@ -173,11 +155,10 @@ Geopy Documentation – https://geopy.readthedocs.io
 
 PyDeck Documentation – https://deckgl.readthedocs.io
 
-GitHub – https://github.com
 <br><br>
 <br>
 
-👩‍💻 Author
+<h2>👩‍💻 Author</h2>
 
 Tanvi H. S. Dalvi
 Second Year – Data Science
