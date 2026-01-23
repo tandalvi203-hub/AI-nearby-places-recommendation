@@ -5,13 +5,13 @@ This project is developed as a demo system for Mumbai city using a fixed user lo
 <br><br>
 <br>
 
-<h2>📌 Project Overview</h2>h2>
+<h2>📌 Project Overview</h2>
 
 Finding the most suitable nearby places can be challenging due to the availability of multiple options with varying distances and ratings. This project addresses the problem by providing top-5 nearby recommendations using location data, user ratings, and distance calculations, presented through an interactive web interface and map visualization.
 <br><br>
 <br>
 
-<h2>🎯 Objectives</h2>h2>
+<h2>🎯 Objectives</h2>
 
 Recommend top-5 nearby places based on category selection
 
@@ -161,5 +161,7 @@ PyDeck Documentation – https://deckgl.readthedocs.io
 <h2>👩‍💻 Author</h2>
 
 Tanvi H. S. Dalvi
+<br>
 Second Year – Data Science
+<br>
 B. K. Birla College of Arts, Science & Commerce, Kalyan
