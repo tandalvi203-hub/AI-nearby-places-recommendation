@@ -80,7 +80,7 @@ Deployed using Streamlit Cloud
 <h2>🛠️ Technologies Used</h2>
 Technology	Purpose<br>
 <b>Python:</b>	Core programming language<br>
-<br>
+
 <b>Pandas:</b>	Data manipulation and analysis<br>
 
 <b>Geopy:</b>	Distance calculation between coordinates<br>
@@ -114,11 +114,11 @@ https://ai-nearby-places-recommendation-mgo5ebgbbansfv83pn6sbx.streamlit.app/
 <br>
 
 <h2>📂 Project Structure</h2>
-AI-nearby-places-recommendation/
-│
-├── app.py                 # Main Streamlit application<br>
-├── Dataset_Mumbai.csv     # Dataset file<br>
-├── requirements.txt       # Python dependencies<br>
+AI-nearby-places-recommendation/<br>
+│  <br>
+├── app.py                 <br>
+├── Dataset_Mumbai.csv    <br>
+├── requirements.txt       <br>
 ├── README.md    <br>
 ├── AI_Smart_Nearby_Places_Recommende.ipynb<br>
 ├── AI_Project_Internship_EdunetFoundation.pptx<br>
