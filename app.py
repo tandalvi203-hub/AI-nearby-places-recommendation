@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 # -------------------------------
-# Load Data
+# Load Dataset
 # -------------------------------
 @st.cache_data
 def load_data():
@@ -21,9 +21,9 @@ def load_data():
 df = load_data()
 
 # -------------------------------
-# User Location (Mumbai)
+# Fixed User Location (Demo Purpose)
 # -------------------------------
-USER_LOCATION = (19.0760, 72.8777)
+USER_LOCATION = (19.0760, 72.8777)  # Mumbai city center
 
 # -------------------------------
 # Recommendation Logic
@@ -32,7 +32,7 @@ def recommend_places(category):
     data = df[df["category"] == category].copy()
 
     if data.empty:
-        return pd.DataFrame()
+        return None
 
     data["distance_km"] = data.apply(
         lambda row: geodesic(
@@ -42,10 +42,12 @@ def recommend_places(category):
         axis=1
     )
 
-    return data.sort_values(
+    top5 = data.sort_values(
         by=["rating", "distance_km"],
         ascending=[False, True]
     ).head(5)
+
+    return top5
 
 # -------------------------------
 # UI Header
@@ -69,30 +71,47 @@ category = st.radio(
 if st.button(f"Get {category.capitalize()} Recommendations"):
     result = recommend_places(category)
 
-    if result.empty:
-        st.warning("No data available for this category")
+    if result is None or result.empty:
+        st.warning("No data available for this category.")
     else:
         # -------------------------------
-        # Table View
+        # Display Table
         # -------------------------------
-        st.dataframe(result[["name", "rating", "distance_km"]])
+        st.dataframe(
+            result[["name", "rating", "distance_km"]],
+            use_container_width=True
+        )
 
         # -------------------------------
-        # Map View
+        # Map Preparation
         # -------------------------------
-        st.subheader("📍 Location View (Hover to see details)")
-
         map_df = result.copy()
         map_df["lat"] = map_df["latitude"]
         map_df["lon"] = map_df["longitude"]
 
-        layer = pdk.Layer(
+        st.subheader("📍 Location View")
+
+        # Scatter (dots)
+        scatter_layer = pdk.Layer(
             "ScatterplotLayer",
             data=map_df,
             get_position="[lon, lat]",
-            get_radius=140,
-            get_fill_color=[255, 99, 71],
+            get_radius=120,
+            get_fill_color=[255, 99, 71],  # tomato red
             pickable=True
+        )
+
+        # Text labels (place names always visible)
+        text_layer = pdk.Layer(
+            "TextLayer",
+            data=map_df,
+            get_position="[lon, lat]",
+            get_text="name",
+            get_size=14,
+            get_color=[255, 255, 255],
+            get_text_anchor="'start'",
+            get_alignment_baseline="'bottom'",
+            pickable=False
         )
 
         view_state = pdk.ViewState(
@@ -105,14 +124,17 @@ if st.button(f"Get {category.capitalize()} Recommendations"):
             "html": """
             <b>{name}</b><br/>
             ⭐ Rating: {rating}<br/>
-            📏 Distance: {distance_km} km
+            📏 Distance: {distance_km:.2f} km
             """,
-            "style": {"backgroundColor": "white", "color": "black"}
+            "style": {
+                "backgroundColor": "white",
+                "color": "black"
+            }
         }
 
         st.pydeck_chart(
             pdk.Deck(
-                layers=[layer],
+                layers=[scatter_layer, text_layer],
                 initial_view_state=view_state,
                 tooltip=tooltip
             )
@@ -122,4 +144,7 @@ if st.button(f"Get {category.capitalize()} Recommendations"):
 # Footer
 # -------------------------------
 st.markdown("---")
-st.caption("Built with Streamlit • AI-based location recommendation system")
+st.caption(
+    "Demo project using fixed user location (Mumbai center). "
+    "Distance calculated using geodesic formula."
+)
