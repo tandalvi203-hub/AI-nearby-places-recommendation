@@ -140,7 +140,7 @@ AI-nearby-places-recommendation/<br>
 ├── README.md    <br>
 ├── AI_Smart_Nearby_Places_Recommende.ipynb<br>
 ├── AI_Project_Internship_EdunetFoundation.pptx<br>
-├── Interface_Screenshots.zip
+├── Interface_Screenshots.zip 
 <br><br>
 <br>
 
