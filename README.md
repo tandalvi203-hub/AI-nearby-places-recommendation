@@ -79,13 +79,13 @@ Deployed using Streamlit Cloud
 
 <h2>🛠️ Technologies Used</h2>
 Technology	Purpose
-Python:	Core programming language
-Pandas:	Data manipulation and analysis
-Geopy:	Distance calculation between coordinates
-Streamlit:	Interactive web application
-PyDeck:	Map visualization with labels and hover details
-GitHub:	Version control and project hosting
-Streamlit: Cloud	Application deployment
+Python:	Core programming language<br>
+Pandas:	Data manipulation and analysis<br>
+Geopy:	Distance calculation between coordinates<br>
+Streamlit:	Interactive web application<br>
+PyDeck:	Map visualization with labels and hover details<br>
+GitHub:	Version control and project hosting<br>
+Streamlit: Cloud	Application deployment<br>
 <br><br>
 <br>
 
