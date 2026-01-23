@@ -138,7 +138,7 @@ AI-nearby-places-recommendation/<br>
 ├── Dataset_Mumbai.csv    <br>
 ├── requirements.txt       <br>
 ├── README.md    <br>
-├── AI_Smart_Nearby_Places_Recommende.ipynb<br>
+├── AI_Smart_Nearby_Places_Recommende.py<br>
 ├── AI_Project_Internship_EdunetFoundation.pptx<br>
 ├── Interface_Screenshots.zip 
 <br><br>
