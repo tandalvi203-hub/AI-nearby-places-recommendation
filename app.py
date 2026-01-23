@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 from geopy.distance import geodesic
+import pydeck as pdk
 
 # -------------------------------
 # Page Configuration
@@ -20,9 +21,9 @@ def load_data():
 df = load_data()
 
 # -------------------------------
-# User Location (Fixed for Mumbai demo)
+# User Location (Mumbai)
 # -------------------------------
-USER_LOCATION = (19.0760, 72.8777)  # Mumbai center
+USER_LOCATION = (19.0760, 72.8777)
 
 # -------------------------------
 # Recommendation Logic
@@ -31,7 +32,7 @@ def recommend_places(category):
     data = df[df["category"] == category].copy()
 
     if data.empty:
-        return None
+        return pd.DataFrame()
 
     data["distance_km"] = data.apply(
         lambda row: geodesic(
@@ -41,12 +42,10 @@ def recommend_places(category):
         axis=1
     )
 
-    top5 = data.sort_values(
+    return data.sort_values(
         by=["rating", "distance_km"],
         ascending=[False, True]
     ).head(5)
-
-    return top5
 
 # -------------------------------
 # UI Header
@@ -64,72 +63,60 @@ category = st.radio(
     horizontal=True
 )
 
-button_label = f"Get {category.capitalize()} Recommendations"
-
 # -------------------------------
 # Action Button
 # -------------------------------
-if st.button(button_label):
-
+if st.button(f"Get {category.capitalize()} Recommendations"):
     result = recommend_places(category)
 
-    if result is None:
-        st.error("No data available for this category")
+    if result.empty:
+        st.warning("No data available for this category")
     else:
         # -------------------------------
-        # Display Table
+        # Table View
         # -------------------------------
-        st.subheader("📊 Top-5 Recommended Places")
-
-        display_df = result[["name", "rating", "distance_km"]]
-        st.dataframe(display_df, use_container_width=True)
+        st.dataframe(result[["name", "rating", "distance_km"]])
 
         # -------------------------------
         # Map View
         # -------------------------------
-        import pydeck as pdk
+        st.subheader("📍 Location View (Hover to see details)")
 
-st.subheader("📍 Location View (Hover to see details)")
+        map_df = result.copy()
+        map_df["lat"] = map_df["latitude"]
+        map_df["lon"] = map_df["longitude"]
 
-map_df = result.copy()
-map_df["lat"] = map_df["latitude"]
-map_df["lon"] = map_df["longitude"]
+        layer = pdk.Layer(
+            "ScatterplotLayer",
+            data=map_df,
+            get_position="[lon, lat]",
+            get_radius=140,
+            get_fill_color=[255, 99, 71],
+            pickable=True
+        )
 
-layer = pdk.Layer(
-    "ScatterplotLayer",
-    data=map_df,
-    get_position="[lon, lat]",
-    get_radius=120,
-    get_fill_color=[255, 99, 71],  # tomato red
-    pickable=True
-)
+        view_state = pdk.ViewState(
+            latitude=map_df["lat"].mean(),
+            longitude=map_df["lon"].mean(),
+            zoom=12
+        )
 
-view_state = pdk.ViewState(
-    latitude=map_df["lat"].mean(),
-    longitude=map_df["lon"].mean(),
-    zoom=12
-)
+        tooltip = {
+            "html": """
+            <b>{name}</b><br/>
+            ⭐ Rating: {rating}<br/>
+            📏 Distance: {distance_km} km
+            """,
+            "style": {"backgroundColor": "white", "color": "black"}
+        }
 
-tooltip = {
-    "html": """
-    <b>{name}</b><br/>
-    ⭐ Rating: {rating}<br/>
-    📏 Distance: {distance_km} km
-    """,
-    "style": {
-        "backgroundColor": "white",
-        "color": "black"
-    }
-}
-
-st.pydeck_chart(
-    pdk.Deck(
-        layers=[layer],
-        initial_view_state=view_state,
-        tooltip=tooltip
-    )
-)
-
+        st.pydeck_chart(
+            pdk.Deck(
+                layers=[layer],
+                initial_view_state=view_state,
+                tooltip=tooltip
+            )
+        )
 
 # -------------------------------
 # Footer
